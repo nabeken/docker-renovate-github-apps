@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.27@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
-FROM renovate/renovate:45.30.10@sha256:36732d726586aac47bc4ded4301ffc08ac3f8eb92dc0311b79d7671315677a01
+FROM renovate/renovate:45.33.0@sha256:4022ae8439f686f6c56f8d2b12f9a1232b92afa24bbc17276f45336d010cefb4
 
 LABEL org.opencontainers.image.source=https://github.com/nabeken/docker-renovate-github-apps \
   org.opencontainers.image.licenses="AGPL-3.0-only"
